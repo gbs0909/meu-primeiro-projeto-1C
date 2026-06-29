@@ -1,0 +1,19 @@
+body{
+   background-color: rgb(58, 57, 55);
+}
+hl{
+   color: rgb(100, 93, 93);
+font-size: medium;
+text-align: center;
+}
+p{
+   color: rgb(10, 10, 228);
+font-size: medium;
+text-align: center;
+}
+img{ 
+width: 20%;
+margin-left: 610px;
+border :10px dotted rgb(22, 22, 223);
+border-bottom: 10px dotted  rgb(224, 7, 7)
+}
